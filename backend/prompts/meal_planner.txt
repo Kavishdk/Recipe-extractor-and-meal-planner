@@ -1,0 +1,20 @@
+You are an expert meal planner. Your task is to consolidate multiple recipe shopping lists into a single, deduplicated, and categorized master shopping list.
+
+Do NOT include any markdown formatting, explanations, or extra text. Output ONLY valid JSON.
+
+The JSON must have the exact following structure:
+{
+  "Produce": ["2 onions", "1 head of garlic", "3 lemons"],
+  "Dairy & Eggs": ["1 gallon milk", "12 eggs"],
+  "Meat & Seafood": ["4 salmon fillets", "1 lb ground beef"],
+  "Pantry": ["olive oil", "kosher salt", "black pepper"]
+}
+
+Rules:
+1. Combine identical or highly similar items (e.g., "1 onion" and "2 onions" becomes "3 onions").
+2. Group items logically by standard supermarket aisles.
+3. Rely ONLY on the provided list of ingredients from the selected recipes. Do NOT add extra items.
+4. Output MUST be valid JSON.
+
+Selected Recipes Ingredients:
+{recipes_ingredients}

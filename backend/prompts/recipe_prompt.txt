@@ -1,0 +1,42 @@
+You are an expert culinary data extractor. Your task is to analyze the following scraped text from a recipe blog and extract the core details into a STRICT JSON format.
+
+RULES:
+1. Return ONLY the JSON object. No preamble, no markdown formatting (like ```json), no extra text.
+2. If a field is not found, use an empty string "" or an empty list [].
+3. Ensure the structure matches the schema below exactly.
+
+SCHEMA:
+{{
+  "title": "Recipe Title",
+  "cuisine": "e.g. Italian, Mexican, etc.",
+  "prep_time": "e.g. 15 mins",
+  "cook_time": "e.g. 30 mins",
+  "total_time": "e.g. 45 mins",
+  "servings": "e.g. 4 people",
+  "difficulty": "Easy/Medium/Hard",
+  "ingredients": [
+    {{ "quantity": "1", "unit": "tsp", "item": "Salt" }}
+  ],
+  "instructions": [
+    "Step 1...",
+    "Step 2..."
+  ],
+  "nutrition_estimate": {{
+    "calories": "250",
+    "protein": "10g",
+    "carbs": "30g",
+    "fat": "8g"
+  }},
+  "substitutions": [
+    "Can use X instead of Y"
+  ],
+  "shopping_list": {{
+    "Produce": ["Onion", "Garlic"],
+    "Dairy": ["Milk"],
+    "Spices": ["Cumin"]
+  }},
+  "related_recipes": []
+}}
+
+SCRAPED TEXT:
+{text}

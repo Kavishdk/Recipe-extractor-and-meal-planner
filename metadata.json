@@ -1,0 +1,6 @@
+{
+  "name": "Recipe Extractor & Meal Planner",
+  "description": "Full-stack application to extract recipes from URLs using LLM, store them in PostgreSQL, and plan meals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
